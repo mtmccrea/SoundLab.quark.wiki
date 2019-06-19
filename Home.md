@@ -1,6 +1,6 @@
 # Welcome to the SoundLab.quark wiki!
 
-**This is Work-in-progress documentation of the SoundLab system.**
+**This is work-in-progress documentation of the SoundLab system.**
 
 Eventually this might become a centralized page linking to various resources related to soundlab setup.
 
