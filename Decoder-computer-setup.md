@@ -1,6 +1,20 @@
-This page documents computer setup for running the SoundLab decoder.
+_This page documents computer setup for running the SoundLab decoder._
 
 Current instructions (as of mid-2019) describe the setup using a Mac Mini.
+
+Table of Contents
+=================
+
+* [Installation](#installation)
+* [Setup](#setup)
+  * [Network](#network)
+  * [Sleep](#sleep)
+  * [Login](#login)
+  * [Startup](#startup)
+  * [Soundcard setup](#soundcard-setup)
+  * [Application permissions in macOS Mojave](#application-permissions-in-macos-mojave)
+
+Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc.go)
 
 # Installation
 Please refer to [README](https://github.com/mtmccrea/SoundLab.quark/blob/master/README.md) for download links.
