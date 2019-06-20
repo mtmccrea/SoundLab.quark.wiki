@@ -23,6 +23,8 @@ Currently we use self-assigned IPs for communicating from the user machine to th
 On the decoder, **set the self-assigned IP manually**, to facilitate faster connection when plugging in user machine. 
 
 Howto: let the decoder self-assign the IP, copy the address, select "use manual IP", paste IP address
+
+Firewall can (should?) be turned on, however `Python` might need to be explicitly granted network access.
 ## Sleep
 * computer should be set to not go to sleep when the screen turns off
 * set screen to turn off after a short time
